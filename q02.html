@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 2: Card Game</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background: #35424a;
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+        }
+        nav {
+            background: #e8491d;
+            padding: 0.5rem 0;
+        }
+        nav ul {
+            padding: 0;
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        nav li {
+            margin: 0 15px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px;
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1, h2, h3 {
+            color: #35424a;
+        }
+        .content-section {
+            margin-bottom: 30px;
+            padding: 15px;
+            border-bottom: 1px solid #e8491d;
+        }
+        .screenshot {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .screenshot img {
+            max-width: 100%;
+            border: 1px solid #ddd;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .code-image {
+            width: 100%;
+            border: 1px solid #ddd;
+            margin: 15px 0;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #35424a;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Question 2: iOS Card Game</h1>
+        <p>IT 358 Assignment 04 - Stefan</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="./a04_Stefan.html">Home</a></li>
+            <li><a href="./q01.html">Question 1</a></li>
+            <li><a href="./q02.html">Question 2</a></li>
+            <li><a href="./q03.html">Question 3</a></li>
+            <li><a href="./q04.html">Question 4</a></li>
+            <li><a href="./q05.html">Question 5</a></li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <section class="content-section">
+            <h2>Description</h2>
+            <p>An iOS app that deals cards to two players and compares their sums to determine a winner.</p>
+            <p>Features:</p>
+            <ul>
+                <li>DEAL button displays four random cards (values 2-14)</li>
+                <li>Compares sums of Player 1 and Player 2 cards</li>
+                <li>Increments score of player with higher sum</li>
+                <li>Displays current winner or "Tie"</li>
+                <li>RESET button returns to initial state</li>
+                <li>Cannot DEAL twice without RESET</li>
+            </ul>
+        </section>
+
+        <section class="content-section">
+            <h2>Code Implementation</h2>
+            <div class="screenshot">
+                
+                <img src="CodeImages/q02 code v1.png" alt="Question 2 Code" class="code-image">
+                    
+                    <br>
+                    
+                    <img src="CodeImages/q02 code v2.png" alt="Question 2 Code" class="code-image">
+                        
+                        <br>
+                        
+                        <img src="CodeImages/q02 code v3.png" alt="Question 2 Code" class="code-image">
+                            
+                            <br>
+                            
+                            <img src="CodeImages/q02 code v4.png" alt="Question 2 Code" class="code-image">
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2>Screenshots</h2>
+            <div class="screenshot">
+                <h3>Figure (a): Initial interface</h3>
+                <img src="OutputImages/q02 output Initial interface.png" alt="Initial interface">
+                <p>Default state with no cards shown</p>
+            </div>
+
+            <div class="screenshot">
+                <h3>Figure (b): After DEAL</h3>
+                <img src="OutputImages/q02 output After DEAL.png" alt="After DEAL">
+                <p>Cards displayed and scores updated based on sums</p>
+            </div>
+
+            <div class="screenshot">
+                <h3>Figure (d): Tie game</h3>
+                <img src="OutputImages/q02 output tie game.png" alt="Tie game">
+                <p>When both players have equal card sums</p>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

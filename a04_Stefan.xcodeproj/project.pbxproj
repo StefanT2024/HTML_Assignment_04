@@ -1,0 +1,102 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXFileReference section */
+		874CF0A02DFA1ACE0069348F /* a04_Stefan.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = a04_Stefan.html; sourceTree = "<group>"; };
+		874CF0A22DFA1C800069348F /* q01.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = q01.html; sourceTree = "<group>"; };
+		874CF0A32DFA1DA40069348F /* q02.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = q02.html; sourceTree = "<group>"; };
+		874CF0A42DFA2CE80069348F /* q03.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = q03.html; sourceTree = "<group>"; };
+		874CF0A52DFA2CF30069348F /* q04.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = q04.html; sourceTree = "<group>"; };
+		874CF0A62DFA2D960069348F /* q05.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = q05.html; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		874CF0AE2DFB77150069348F /* OutputImages */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = OutputImages;
+			sourceTree = "<group>";
+		};
+		874CF0AF2DFB771F0069348F /* CodeImages */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = CodeImages;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXGroup section */
+		874CF0992DFA1AC80069348F = {
+			isa = PBXGroup;
+			children = (
+				874CF0AF2DFB771F0069348F /* CodeImages */,
+				874CF0AE2DFB77150069348F /* OutputImages */,
+				874CF0A62DFA2D960069348F /* q05.html */,
+				874CF0A52DFA2CF30069348F /* q04.html */,
+				874CF0A42DFA2CE80069348F /* q03.html */,
+				874CF0A32DFA1DA40069348F /* q02.html */,
+				874CF0A22DFA1C800069348F /* q01.html */,
+				874CF0A02DFA1ACE0069348F /* a04_Stefan.html */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXProject section */
+		874CF09A2DFA1AC80069348F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1630;
+			};
+			buildConfigurationList = 874CF09D2DFA1AC80069348F /* Build configuration list for PBXProject "a04_Stefan" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 874CF0992DFA1AC80069348F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+			);
+		};
+/* End PBXProject section */
+
+/* Begin XCBuildConfiguration section */
+		874CF09E2DFA1AC80069348F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEVELOPMENT_TEAM = 79998Y4H4M;
+			};
+			name = Debug;
+		};
+		874CF09F2DFA1AC80069348F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEVELOPMENT_TEAM = 79998Y4H4M;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		874CF09D2DFA1AC80069348F /* Build configuration list for PBXProject "a04_Stefan" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				874CF09E2DFA1AC80069348F /* Debug */,
+				874CF09F2DFA1AC80069348F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 874CF09A2DFA1AC80069348F /* Project object */;
+}

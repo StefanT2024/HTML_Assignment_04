@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 1: SwiftUI Interface Description</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background: #35424a;
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+        }
+        nav {
+            background: #e8491d;
+            padding: 0.5rem 0;
+        }
+        nav ul {
+            padding: 0;
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        nav li {
+            margin: 0 15px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px;
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1, h2, h3 {
+            color: #35424a;
+        }
+        .content-section {
+            margin-bottom: 30px;
+            padding: 15px;
+            border-bottom: 1px solid #e8491d;
+        }
+        .screenshot {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .screenshot img {
+            max-width: 100%;
+            border: 1px solid #ddd;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .code-image {
+            width: 100%;
+            border: 1px solid #ddd;
+            margin: 15px 0;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #35424a;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Question 1: SwiftUI Interface Description</h1>
+        <p>IT 358 Assignment 04 - Stefan</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="./a04_Stefan.html">Home</a></li>
+            <li><a href="./q01.html">Question 1</a></li>
+            <li><a href="./q02.html">Question 2</a></li>
+            <li><a href="./q03.html">Question 3</a></li>
+            <li><a href="./q04.html">Question 4</a></li>
+            <li><a href="./q05.html">Question 5</a></li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <section class="content-section">
+            <h2>Description</h2>
+            <p>This SwiftUI code defines a dynamic user interface that acts as both a design tool showcase and a design tip generator. It leverages reactive state management using @State to update the interface in response to user interactions.</p>
+            <p>The app includes:</p>
+            <ul>
+                <li>Logo Area with two logos displayed side by side</li>
+                <li>Title ("Design Essentials") with .largeTitle.bold() styling</li>
+                <li>Subtitle ("Refine your UI and UX skills")</li>
+                <li>Two rows of Tool Cards (InfoCard structs)</li>
+                <li>Show/Hide Design Tip Button with animation</li>
+                <li>Reset Button with Mac-OS-X-Logo-2001 image</li>
+            </ul>
+        </section>
+
+        <section class="content-section">
+            <h2>Code Implementation</h2>
+            
+            <div class="screenshot">
+                <img src="CodeImages/q01 ver1.png" alt="Question 1 Code" class="code-image-1">
+                    <br>
+                    <img src="CodeImages/q01 ver2.png" alt="Question 2 Code" class="code-image-2">
+                        <br>
+                        <img src="CodeImages/q01 ver3.png" alt="Question 3 Code" class="code-image-3">
+                            <br>
+                            <img src="CodeImages/q01 ver4.png" alt="Question 4 Code" class="code-image-4">
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2>Screenshots</h2>
+            <div class="screenshot">
+                <h3>Figure 1: Initial view with default theme</h3>
+                <img src="OutputImages/q01 Defualt.png" alt="Initial view">
+                <p>Default state showing logos, title, and tool cards</p>
+            </div>
+
+            <div class="screenshot">
+                <h3>Figure 2: Design tip shown</h3>
+                <img src="OutputImages/q01 yellow box.png" alt="Design tip shown">
+                <p>After tapping "Get Design Tip" showing random tip in yellow box</p>
+            </div>
+
+            <div class="screenshot">
+                <h3>Figure 3: Theme changed</h3>
+                <img src="OutputImages/q01 background color.png" alt="Theme changed">
+                <p>After tapping "Change Theme" with random pastel background</p>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

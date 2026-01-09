@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 5: SwiftUI Calculator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background: #35424a;
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+        }
+        nav {
+            background: #e8491d;
+            padding: 0.5rem 0;
+        }
+        nav ul {
+            padding: 0;
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        nav li {
+            margin: 0 15px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px;
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1, h2, h3 {
+            color: #35424a;
+        }
+        .content-section {
+            margin-bottom: 30px;
+            padding: 15px;
+            border-bottom: 1px solid #e8491d;
+        }
+        .screenshot {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .screenshot img {
+            max-width: 100%;
+            border: 1px solid #ddd;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .code-image {
+            width: 100%;
+            border: 1px solid #ddd;
+            margin: 15px 0;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #35424a;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Question 5: SwiftUI Calculator</h1>
+        <p>IT 358 Assignment 04 - Stefan</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="a04_Stefan.html">Home</a></li>
+            <li><a href="q01.html">Question 1</a></li>
+            <li><a href="q02.html">Question 2</a></li>
+            <li><a href="q03.html">Question 3</a></li>
+            <li><a href="q04.html">Question 4</a></li>
+            <li><a href="q05.html">Question 5</a></li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <section class="content-section">
+            <h2>Description</h2>
+            <p>An interactive SwiftUI calculator with sliders for input values.</p>
+            <p>Features:</p>
+            <ul>
+                <li>Two sliders (0-100 and 0-50 ranges)</li>
+                <li>Four operations: Sum, Product, Difference, Quotient</li>
+                <li>Default Sum operation on launch</li>
+                <li>Dynamic result updates</li>
+                <li>Smiley face with tap gesture animation</li>
+                <li>Handles divide-by-zero case</li>
+                <li>Values displayed with 2 decimal places</li>
+            </ul>
+        </section>
+
+        <section class="content-section">
+            <h2>Code Implementation</h2>
+            <div class="screenshot">
+                <img src="CodeImages/q05 Code v1.png" alt="Question 5 Code" class="code-image">
+                    <br>
+                    <img src="CodeImages/q05 Code v2.png" alt="Question 5 Code" class="code-image">
+                        <br>
+                        <img src="CodeImages/q05 Code v3.png" alt="Question 5 Code" class="code-image">
+                            <br>
+                            <img src="CodeImages/q05 Code v4.png" alt="Question 5 Code" class="code-image">
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2>Screenshots</h2>
+            <div class="screenshot">
+                <h3>Initial Screen with Default values</h3>
+                <img src="OutputImages/q05 default values.png" alt="Initial screen with default values">
+            </div>
+
+            <div class="screenshot">
+                <h3>difference</h3>
+                <img src="OutputImages/q05 difference.png" alt="difference">
+            </div>
+
+            <div class="screenshot">
+                <h3>hidden message</h3>
+                <img src="OutputImages/q05 hidden message.png" alt="hidden message">
+            </div>
+            
+            <div class="screenshot">
+                <h3>product</h3>
+                <img src="OutputImages/q05 product.png" alt="product">
+            </div>
+            
+            <div class="screenshot">
+                <h3>Quotient</h3>
+                <img src="OutputImages/q05 Quotient.png" alt="Quotient">
+            </div>
+            
+            <div class="screenshot">
+                <h3>Quotient with 0.0</h3>
+                <img src="OutputImages/q05 quotient with 0.0.png" alt="Quotient with 0.0">
+            </div>
+            
+            <div class="screenshot">
+                <h3>sum</h3>
+                <img src="OutputImages/q05 sum.png" alt="Sum operation">
+            </div>
+            
+        </section>
+    </div>
+</body>
+</html>
